@@ -14,8 +14,7 @@ const teamMembers = [
     title: <><GunnercookeName /> Partner</>,
     role: "Specialises in inheritance tax planning, trusts and Family Investment Companies, providing tailored advice to protect and pass on family wealth.",
     image: "/images/Paul-Colman.jpg",
-    position: "object-center",
-    fit: "object-contain",
+    position: "object-top",
   },
   {
     name: "Lana Fairfield",
@@ -81,23 +80,13 @@ export default function TeamPage() {
                 "
               >
                 {/* IMAGE */}
-                <div className="relative w-full h-105 overflow-hidden bg-[#e7e2d9]">
-                  {member.fit === "object-contain" && (
-                    <Image
-                      src={member.image}
-                      alt=""
-                      aria-hidden="true"
-                      fill
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                      className="scale-110 object-cover blur-2xl opacity-70"
-                    />
-                  )}
+                <div className="relative w-full h-105 overflow-hidden">
                   <Image
                     src={member.image}
                     alt={member.name}
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
-                    className={`z-10 ${member.fit ?? "object-cover"} ${member.position}`}
+                    className={`object-cover ${member.position}`}
                   />
                 </div>
 
