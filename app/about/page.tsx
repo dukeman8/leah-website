@@ -103,10 +103,6 @@ export default function AboutPage() {
             </p>
 
             <p className="mt-5 text-[#b9b2a6] leading-relaxed max-w-3xl">
-              Paul Colman is a <GunnercookeName /> Partner who specialises in inheritance tax planning, trusts and Family Investment Companies, providing tailored advice to protect and pass on family wealth.
-            </p>
-
-            <p className="mt-5 text-[#b9b2a6] leading-relaxed max-w-3xl">
               We also support families who experience issues that impact mental capacity.
             </p>
 
