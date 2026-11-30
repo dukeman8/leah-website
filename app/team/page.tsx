@@ -14,8 +14,7 @@ const teamMembers = [
     title: <><GunnercookeName /> Partner</>,
     role: "Specialises in inheritance tax planning, trusts and Family Investment Companies, providing tailored advice to protect and pass on family wealth.",
     image: "/images/Paul-Colman.jpg",
-    position: "object-[50%_30%]",
-    scale: "scale-90",
+    position: "object-[50%_5%]",
   },
   {
     name: "Lana Fairfield",
@@ -87,7 +86,7 @@ export default function TeamPage() {
                     alt={member.name}
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
-                    className={`object-cover ${member.position} ${member.scale ?? ""}`}
+                    className={`object-cover ${member.position}`}
                   />
                 </div>
 
