@@ -63,7 +63,11 @@ export default function BlogCard({
         </p>
 
         <h3 className="mt-3 text-xl font-semibold tracking-tight text-[#f5f0e6]">
-          {title}
+          {title.split(/(Gunnercooke)/g).map((part, index) =>
+            part === "Gunnercooke" ? (
+              <span key={index}>Gunner<em>cooke</em></span>
+            ) : part
+          )}
         </h3>
 
         <p className="mt-4 flex-1 text-sm leading-relaxed text-[#b9b2a6]">

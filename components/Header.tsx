@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import GunnercookeName from "@/components/GunnercookeName";
 
 const navItems = [
   { href: "/", label: "Home" },
@@ -38,7 +39,7 @@ export default function Header() {
           </span>
 
           <span className="mt-1 block text-[10px] tracking-[0.22em] uppercase text-[#c8a96a]">
-            Private Client Solicitor at Gunnercooke
+            Private Client Solicitor at <GunnercookeName />
           </span>
         </Link>
 

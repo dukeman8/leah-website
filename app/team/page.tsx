@@ -1,30 +1,38 @@
 import Image from "next/image";
+import GunnercookeName from "@/components/GunnercookeName";
 
 const teamMembers = [
   {
     name: "Leah Hanson TEP",
-    title: "Gunnercooke Partner",
+    title: <><GunnercookeName /> Partner</>,
     role: "Works closely with individuals and families to put the right plans in place for the future, providing clear, practical advice on Probate, Wills, Power of Attorney and Trusts.",
     image: "/images/team-1.jpg",
     position: "object-[50%_15%]",
   },
   {
+    name: "Paul Colman",
+    title: <><GunnercookeName /> Partner</>,
+    role: "Specialises in inheritance tax planning, trusts and Family Investment Companies, providing tailored advice to protect and pass on family wealth.",
+    image: "/images/Paul-Colman.jpg",
+    position: "object-[50%_30%]",
+  },
+  {
     name: "Lana Fairfield",
-    title: "Gunnercooke Partner",
+    title: <><GunnercookeName /> Partner</>,
     role: "Works alongside Leah to support clients on private client matters, offering a thoughtful and collaborative approach to ensure every client feels supported and well advised.",
     image: "/images/team-2.jpg",
     position: "object-[50%_30%]",
   },
   {
     name: "Rebecca Morris",
-    title: "Gunnercooke Legal Assistant",
+    title: <><GunnercookeName /> Legal Assistant</>,
     role: "Supports clients with Wills, Powers of Attorney, Probate and Estate Administration, providing a friendly and organised approach to keep everything progressing efficiently and with attention to detail.",
     image: "/images/team-3.jpg",
     position: "object-[50%_30%]",
   },
   {
     name: "Lorraine Greenwood",
-    title: "Gunnercooke Consultant",
+    title: <><GunnercookeName /> Consultant</>,
     role: "Specialises in Probate and Estate Administration, guiding families through the process with sensitivity and care while ensuring matters are handled as smoothly as possible.",
     image: "/images/team-4.jpg",
     position: "object-[50%_25%]",
@@ -84,17 +92,17 @@ export default function TeamPage() {
 
                 {/* CONTENT */}
                 <div className="p-6">
-                  <p className="text-xs uppercase tracking-[0.22em] text-[#c8a96a]">
+                  {member.title && <p className="text-xs uppercase tracking-[0.22em] text-[#c8a96a]">
                     {member.title}
-                  </p>
+                  </p>}
 
                   <h2 className="mt-2 text-2xl font-semibold tracking-tight text-[#1f1f1f]">
                     {member.name}
                   </h2>
 
-                  <p className="mt-4 text-[#5f5a52] leading-relaxed">
+                  {member.role && <p className="mt-4 text-[#5f5a52] leading-relaxed">
                     {member.role}
-                  </p>
+                  </p>}
                 </div>
               </div>
             ))}

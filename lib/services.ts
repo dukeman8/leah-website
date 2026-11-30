@@ -31,4 +31,15 @@ export const services = [
     metaTitle: "Trusts Solicitor | Asset Protection & Planning",
     metaDescription: "Legal advice on trusts for inheritance and asset protection.",
   },
+  {
+    title: "Inheritance Tax Planning",
+    slug: "inheritance-tax-planning",
+    description:
+      "Plan ahead to protect your wealth and pass more on to the people who matter. We provide tailored Inheritance Tax planning advice, including lifetime gifting, trusts, Family Investment Companies and available tax reliefs",
+    content:
+      "Plan ahead to protect your wealth and pass more on to the people who matter. We provide tailored Inheritance Tax planning advice, including lifetime gifting, trusts, Family Investment Companies and available tax reliefs",
+    metaTitle: "Inheritance Tax Planning | Tailored Advice",
+    metaDescription:
+      "Tailored Inheritance Tax planning advice, including lifetime gifting, trusts, Family Investment Companies and available tax reliefs.",
+  },
 ];

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import GunnercookeName from "@/components/GunnercookeName";
 import {
   BadgeCheck,
   FileText,
@@ -94,11 +95,15 @@ export default function AboutPage() {
             </p>
 
             <h2 className="mt-3 text-2xl font-semibold tracking-tight">
-              Working as part of Gunnercooke, Leah and her Team are qualified solicitors who specialise in private client law
+              Working as part of <a href="https://gunnercooke.com/" target="_blank" rel="noopener noreferrer" className="underline decoration-[#c8a96a] underline-offset-4 hover:text-[#c8a96a]"><GunnercookeName /></a>, Leah and her Team are qualified solicitors who specialise in private client law
             </h2>
 
             <p className="mt-5 text-[#b9b2a6] leading-relaxed max-w-3xl">
               The Team have extensive experience advising individuals and families on estate planning and related legal matters, dealing with a variety of types of clients including business owners and high net worth individuals.
+            </p>
+
+            <p className="mt-5 text-[#b9b2a6] leading-relaxed max-w-3xl">
+              Paul Colman is a <GunnercookeName /> Partner who specialises in inheritance tax planning, trusts and Family Investment Companies, providing tailored advice to protect and pass on family wealth.
             </p>
 
             <p className="mt-5 text-[#b9b2a6] leading-relaxed max-w-3xl">

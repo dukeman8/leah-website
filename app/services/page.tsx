@@ -5,6 +5,7 @@ import {
   FileText,
   ShieldCheck,
   Landmark,
+  PiggyBank,
 } from "lucide-react";
 
 import { services } from "@/lib/services";
@@ -20,6 +21,7 @@ const icons = [
   FileText,
   ShieldCheck,
   Landmark,
+  PiggyBank,
 ];
 
 export default function ServicesPage() {

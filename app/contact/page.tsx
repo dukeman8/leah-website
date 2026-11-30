@@ -65,7 +65,7 @@ export default function ContactPage() {
                     className="mt-0.5 shrink-0 text-[#c8a96a]"
                   />
 
-                  <span className="break-all">leah.hanson@gunnercooke.com</span>
+                  <span className="break-all">leah.hanson@gunner<em>cooke</em>.com</span>
                 </p>
 
                 <p className="flex min-w-0 gap-3">

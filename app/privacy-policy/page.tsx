@@ -64,7 +64,7 @@ export default function PrivacyPolicyPage() {
                 </p>
 
                 <p className="mt-2">
-                  Email: leah.hanson@gunnercooke.com
+                  Email: leah.hanson@gunner<em>cooke</em>.com
                 </p>
 
                 <p className="mt-1">

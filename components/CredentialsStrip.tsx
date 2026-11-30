@@ -4,6 +4,7 @@ import {
   MapPin,
   PoundSterling,
 } from "lucide-react";
+import GunnercookeName from "@/components/GunnercookeName";
 
 const credentials = [
   {
@@ -11,7 +12,7 @@ const credentials = [
     icon: BadgeCheck,
   },
   {
-    label: "Gunnercooke partner",
+    label: <><GunnercookeName /> partner</>,
     icon: Building2,
   },
   {
@@ -34,12 +35,12 @@ export default function CredentialsStrip() {
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
 
-            {credentials.map((item) => {
+            {credentials.map((item, index) => {
               const Icon = item.icon;
 
               return (
                 <div
-                  key={item.label}
+                  key={index}
                   className="flex items-center gap-3 text-[#f5f0e6]"
                 >
 

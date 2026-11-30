@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Building2, Mail, MapPin, Phone } from "lucide-react";
+import GunnercookeName from "@/components/GunnercookeName";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -34,7 +35,7 @@ export default function Footer() {
             </span>
 
             <span className="mt-1 block text-[10px] leading-relaxed tracking-[0.22em] uppercase text-[#c8a96a]">
-              <span className="block">Gunnercooke</span>
+              <span className="block"><GunnercookeName /></span>
               <span className="mt-1 block">Private Client Solicitor</span>
             </span>
 
@@ -118,7 +119,7 @@ export default function Footer() {
                 className="mt-0.5 shrink-0 text-[#c8a96a]"
               />
 
-              <span>leah.hanson@gunnercooke.com</span>
+              <span>leah.hanson@gunner<em>cooke</em>.com</span>
             </p>
 
             <p className="flex gap-3">
@@ -136,7 +137,7 @@ export default function Footer() {
                 className="mt-0.5 shrink-0 text-[#c8a96a]"
               />
 
-              <span>Gunnercooke, West Village, Wellington St, Leeds. LS1 1BA</span>
+              <span><GunnercookeName />, West Village, Wellington St, Leeds. LS1 1BA</span>
             </p>
 
             <p className="flex gap-3">
@@ -145,7 +146,7 @@ export default function Footer() {
                 className="mt-0.5 shrink-0 text-[#c8a96a]"
               />
 
-              <span>Gunnercooke, Pall Mall, 1 Pollen Square, 59 King St, Manchester. M2 4PD</span>
+              <span><GunnercookeName />, Pall Mall, 1 Pollen Square, 59 King St, Manchester. M2 4PD</span>
             </p>
 
           </div>
@@ -160,7 +161,7 @@ export default function Footer() {
         <div className="max-w-6xl mx-auto px-6 py-5 text-xs text-[#b9b2a6] flex flex-col md:flex-row justify-between gap-2">
 
           <p>
-            © {new Date().getFullYear()} Leah Hanson Private Client Solicitor at Gunnercooke. All rights reserved.
+            © {new Date().getFullYear()} Leah Hanson Private Client Solicitor at <GunnercookeName />. All rights reserved.
           </p>
 
           <p>

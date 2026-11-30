@@ -4,11 +4,12 @@ import {
   BriefcaseBusiness,
   ShieldCheck,
   Landmark,
+  PiggyBank,
 } from "lucide-react";
 
 import { services } from "@/lib/services";
 
-const icons = [FileText, BriefcaseBusiness, ShieldCheck, Landmark];
+const icons = [FileText, BriefcaseBusiness, ShieldCheck, Landmark, PiggyBank];
 
 export default function ServicesSection() {
   return (
