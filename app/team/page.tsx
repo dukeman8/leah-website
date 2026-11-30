@@ -14,7 +14,7 @@ const teamMembers = [
     title: <><GunnercookeName /> Partner</>,
     role: "Specialises in inheritance tax planning, trusts and Family Investment Companies, providing tailored advice to protect and pass on family wealth.",
     image: "/images/Paul-Colman.jpg",
-    position: "object-top",
+    position: "object-[50%_15%]",
   },
   {
     name: "Lana Fairfield",
